@@ -1,9 +1,9 @@
 cask "grasp" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.23.1"
-  sha256 arm:   "ccb493a0fb59693b878199426012346d45be365e160903249c96dda9d18f59db",
-         intel: "e8821e54edab672c8163a816d37722f62ccd8df2e213d857bbb97c896e96ede3"
+  version "0.25.0"
+  sha256 arm:   "045ccce794a01cbd0ae0d466239bf1e0dcc7f3516a7690fa183383ec8b55702a",
+         intel: "08786e2df0e56a9c7dfc65c91f94d62188b7099e8bdc93b0e71c7ed78628baa9"
 
   url "https://downloads.graspable.dev/releases/#{version}/grasp-#{version}-darwin-#{arch}.tar.gz",
       verified: "downloads.graspable.dev/"
